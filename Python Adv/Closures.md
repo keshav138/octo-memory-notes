@@ -1,4 +1,4 @@
-
+e
 
 Closures in Python are one of those concepts that seem mysterious at first glance but are actually quite elegant once you understand how they work. They’re a powerful feature that lets functions “remember” the environment in which they were created — even after that environment is gone.
 
